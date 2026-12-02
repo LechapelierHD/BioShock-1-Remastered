@@ -1,5 +1,3 @@
-# BioShock-1-Remastered
-
 # 🌊 BioShock 1 Remastered — Archipelago Randomizer
 
 > 🚧 **COMING SOON — Under development** 🚧
