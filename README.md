@@ -1,5 +1,5 @@
 # 🌊 BioShock 1 Remastered — Archipelago Randomizer
-https://countingdownto.com/?c=playtest-released-kppj
+<iframe src="https://countingdownto.com/w4/playtest-released-kppj" title="playtest released countdown" frameborder="0" style="width:420px;height:184px;border-radius:5px;"></iframe>
 > 🚧 **PLAYTEST — Under development** 🚧
 > Several features have not been fully validated in-game yet. Back up your saves, and expect bugs.
 
