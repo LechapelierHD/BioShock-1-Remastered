@@ -1,44 +1,61 @@
 # 🌊 BioShock 1 Remastered — Archipelago Randomizer
 
-> 🚧 **COMING SOON — Under development** 🚧
+> 🚧 **PLAYTEST — Under development** 🚧
+> Several features have not been fully validated in-game yet. Back up your saves, and expect bugs.
 
-Rediscover Rapture like you've never seen it before! This mod transforms **BioShock 2 Remastered** into a multiworld randomizer compatible with [Archipelago](https://archipelago.gg).
+Rediscover Rapture in a new way! This mod turns **BioShock Remastered** into a multiworld randomizer compatible with [Archipelago](https://archipelago.gg).
 
-No more rote: in this mode, all the treasures of Rapture are mixed. By searching a corpse or opening a safe, you may come across a weapon upgrade, a powerful plasmid... or an essential item intended for one of your friends in a completely different game. In exchange, as soon as another player finds one of your items, it is sent directly to your inventory in real time!
+Searching a container or opening a safe can send an item to you, or to a friend playing a completely different game. When another player finds one of your items, the client delivers it to you while you play.
 
-Whether you prefer to take on the challenge **solo** or experience the chaos **in multiplayer**, each game becomes unique.
+Play **solo** or **in a multiworld**.
 
 ---
 
 ## 🎯 Your mission
-Cross Rapture, adapt your strategy to the items you receive and **defeat the final boss** to validate your victory.
+Cross Rapture, make the most of the items you receive and **defeat Fontaine**.
 
 ---
 
-## 🎲 What to expect in-game?
+## 🎲 What to expect in-game
 
-### What you can unlock (Items)
-All your arsenal and powers are scattered throughout the game:
-* **Your weapons:** Rivet Gun, Drill, Machine Gun, Shotgun, Grenade Launcher, Harpoon Gun...
-* **Your plasmids:** Electric Arc, Incineration, Telekinesis, Winter Breath, Scout...
-* **Your tonics:** All physical, combat and engineering tonics.
-* **Your progress:** Additional plasmid/tonics slots and weapon upgrade stations (*Power to the People*).
-* **Your survival:** Access keys, ADAM, health kits, EVE syringes, dollars and ammunition.
-* **Traps (if activated):** Beware of penalties that drain your life (*Health Drain*) or your EVE (*EVE Drain*) in the middle of combat!
+### Items in the multiworld
+* **Weapons:** Pistol, Machine Gun, Shotgun, Chemical Thrower, Crossbow, Grenade Launcher, Research Camera, and weapon mods.
+* **Plasmids:** Incinerate!, Telekinesis, Winter Blast, Insect Swarm, Enrage, Target Dummy, Cyclone Trap and more.
+* **Tonics:** Physical, combat, engineering and research tonics.
+* **Upgrades:** Plasmid and tonic slots, plasmid/tonic upgrades, max health and max EVE.
+* **Supplies:** ADAM, first aid kits, EVE hypos, dollars, ammunition and consumables.
+* **Traps (optional):** Health Drain and EVE Drain.
 
-### Where to look? (Checks)
-Depending on the game mode chosen, almost anything can hide a surprise:
-* **Major locations:** Ground weapons, plasmids, tools and safes.
-* **Resources and machines:** Treatment kits, EVE syringes, dispensers (*Circus of Values*, *El Ammo Bandito*, *Gatherer's Garden*) and *Gene Banks*.
-* **Extensive exploration:** Trash cans, crates, suitcases, desks, corpses and consumables on the ground.
-* **Little Sisters:** Saving or harvesting a Little Sister earns you a randomized item.
+The story is not rewritten: the game still hands you the items it needs you to have (Electro Bolt, for example, stays in the intro scene).
+
+### Checks
+Depending on the location scope you choose:
+* **Key items:** Weapons, plasmids and tools.
+* **Resources:** ADAM, first aid kits and EVE hypos.
+* **Safes and vending machines.**
+* **Containers:** Trash cans, crates, suitcases, many corpses and more.
+* **Everything:** Adds consumables on the ground and some stations, such as Gene Banks.
+* **Little Sisters (optional):** Saving or harvesting one counts as a check.
+* **Enemy corpses (optional, experimental):** Up to 10 checks per level for searching enemies you killed.
+
+Not every object in the game is a check.
 
 ---
 
 ## 🎛️ Personalize your experience
+* **Location scope:** From key items only to a much longer exploration run.
+* **Starting kit:**
+  * *None:* No starting items.
+  * *Basic:* Start with the Wrench.
+  * *Full:* Wrench, Incinerate!, Telekinesis and Research Camera.
+* **Replace ground loot:** Weapons, ammo, health items and food lying on the ground, at active locations, give 1 dollar instead.
+* **Trap percentage:** Replace 0 to 50% of the filler items with traps.
+* **Little Sister and enemy corpse checks:** Turn them on or off.
 
-Before starting the game, you can adjust the difficulty and duration according to your wishes:
-* **Game duration:** Choose a quick run (key items only) or a total exploration where every trash can and corpse counts.
-* **Free or linear progression:** Let the levels open in story order, or mix access to the different areas of Rapture for non-linear progression.
-* **Customized start:** Start empty-handed for a hardcore challenge, or head out with a basic kit to charge into the action without risking getting stuck.
-* **Chaos Mode (Traps):** Add a percentage of traps to the world to spice up your exploration.
+Levels are played in the normal story order.
+
+---
+
+## ⚠️ Good to know
+* Some levels cannot be revisited. Collect what you can before moving on.
+* The generator keeps progression items out of levels with no return and off enemy corpses.
