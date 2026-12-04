@@ -1,5 +1,4 @@
 # 🌊 BioShock 1 Remastered — Archipelago Randomizer
-![playtest released](https://countingdownto.com)
 
 > 🚧 **PLAYTEST — Under development** 🚧
 > Several features have not been fully validated in-game yet. Back up your saves, and expect bugs.
