@@ -54,6 +54,7 @@ Not every object in the game is a check.
 
 Levels are played in the normal story order.
 
+To follow the progress of the mod, see previews and not miss any future updates, join our Discord server here : [https://discord.gg/ec2DwysD68]
 ---
 
 ## ⚠️ Good to know
