@@ -60,3 +60,9 @@ To follow the progress of the mod, see previews and not miss any future updates,
 ## ⚠️ Good to know
 * Some levels cannot be revisited. Collect what you can before moving on.
 * The generator keeps progression items out of levels with no return and off enemy corpses.
+
+* ## License & Credits
+
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+
+*Note: Parts of this project were generated with AI assistance, then manually reviewed, analyzed, tested, and corrected by a human.*
