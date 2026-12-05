@@ -63,6 +63,6 @@ To follow the progress of the mod, see previews and not miss any future updates,
 
 * ## License & Credits
 
-This project is licensed under the **MIT License** - see the [LICENSE] [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) file for details.
+This project is licensed under the **MIT License** - see the [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) file for details.
 
 *Note: Parts of this project were generated with AI assistance, then manually reviewed, analyzed, tested, and corrected by a human.*
