@@ -63,6 +63,6 @@ To follow the progress of the mod, see previews and not miss any future updates,
 
 * ## License & Credits
 
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License** - see the [LICENSE](MIT License.txt) file for details.
 
 *Note: Parts of this project were generated with AI assistance, then manually reviewed, analyzed, tested, and corrected by a human.*
