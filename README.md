@@ -3,8 +3,9 @@
 > 🚧 **PLAYTEST — Under development** 🚧
 > Several features have not been fully validated in-game yet. Back up your saves, and expect bugs.
 
+**Website / Options site:** https://lechapelierhd.github.io/BioShock1-AP-site/
 **Synthorium catalog:** https://lechapelierhd.github.io/Synthorium-site/worlds.html
-**Options site:** https://lechapelierhd.github.io/BioShock1-AP-site/
+**Releases:** https://github.com/LechapelierHD/BioShock-1-Remastered/releases
 
 
 Rediscover Rapture in a new way! This mod turns **BioShock Remastered** into a multiworld randomizer compatible with [Archipelago](https://archipelago.gg).
