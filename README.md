@@ -3,6 +3,10 @@
 > 🚧 **PLAYTEST — Under development** 🚧
 > Several features have not been fully validated in-game yet. Back up your saves, and expect bugs.
 
+**Synthorium catalog:** https://lechapelierhd.github.io/Synthorium-site/worlds.html
+**Options site:** https://lechapelierhd.github.io/BioShock1-AP-site/
+
+
 Rediscover Rapture in a new way! This mod turns **BioShock Remastered** into a multiworld randomizer compatible with [Archipelago](https://archipelago.gg).
 
 Searching a container or opening a safe can send an item to you, or to a friend playing a completely different game. When another player finds one of your items, the client delivers it to you while you play.
