@@ -1,0 +1,14 @@
+<UserControl x:Class="Bs1.AP.Client.CheckMouse"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Height="128">
+  <Border CornerRadius="10" BorderThickness="1" ClipToBounds="True"
+          Background="#FF071C24" BorderBrush="{DynamicResource SubtleBorderBrush}">
+    <Grid>
+      <Canvas x:Name="Yard" ClipToBounds="True" />
+      <TextBlock x:Name="Caption" Margin="12,8,12,0" FontSize="12"
+                 Foreground="{DynamicResource SubtleTextBrush}"
+                 HorizontalAlignment="Left" VerticalAlignment="Top" />
+    </Grid>
+  </Border>
+</UserControl>

@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>Bs1.AP.Client</RootNamespace>
+    <AssemblyName>Bs1.AP.Client</AssemblyName>
+    <ApplicationTitle>BioShock Remastered Archipelago</ApplicationTitle>
+    <ApplicationIcon>assets\app.ico</ApplicationIcon>
+    <Version>1.0.2</Version>
+    <PlatformTarget>x64</PlatformTarget>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>false</SelfContained>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="assets\logo.png" />
+    <Resource Include="assets\mark.png" />
+    <Resource Include="assets\app.ico" />
+    <Resource Include="assets\holo_ap.png" />
+    <Content Include="assets\holo_ap.png" Link="holo_ap.png" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="catalog.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="playtest.txt" CopyToOutputDirectory="PreserveNewest" Condition="'$(Playtest)'=='true'" />
+    <Content Include="Patchs\patches.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="..\mod_src\dinput8.dll" Link="dinput8.dll" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\mod_src\dinput8.dll')" />
+    <Content Include="..\dist\dinput8.dll" Link="dinput8.dll" CopyToOutputDirectory="PreserveNewest" Condition="!Exists('..\mod_src\dinput8.dll') And Exists('..\dist\dinput8.dll')" />
+    <Content Include="..\dist\bioshock.apworld" Link="bioshock.apworld" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\dist\bioshock.apworld')" />
+    <Content Include="..\dist\Splicer.yaml" Link="Splicer.yaml" CopyToOutputDirectory="PreserveNewest" Condition="Exists('..\dist\Splicer.yaml')" />
+  </ItemGroup>
+  <ItemGroup Condition="Exists('update_token.txt')">
+    <EmbeddedResource Include="update_token.txt" LogicalName="update_token.txt" />
+  </ItemGroup>
+  <ItemGroup Condition="Exists('report_webhook.txt')">
+    <EmbeddedResource Include="report_webhook.txt" LogicalName="report_webhook.txt" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,202 @@
+﻿<UserControl x:Class="Bs1.AP.Client.OptionsView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Grid>
+    <StackPanel x:Name="Step1" MaxWidth="980" HorizontalAlignment="Left">
+      <TextBlock Style="{StaticResource PageTitleStyle}" Text="Configurer les réglages Archipelago" />
+      <TextBlock Style="{StaticResource BodyTextStyle}" Text="Archipelago appelle ces réglages un YAML : un petit fichier texte qui décrit comment se joue ton BioShock Remastered. Chaque joueur d'un multimonde en a un, et l'hôte en a besoin avant de générer la partie." />
+      <TextBlock Style="{StaticResource BodyTextStyle}" Text="Enregistre le fichier et envoie-le à la personne qui héberge. Si c'est toi, il sera ajouté à la page Héberger. Les objets reçus sont injectés en jeu via le mod." />
+
+      <Border Style="{StaticResource SectionRuleStyle}">
+        <TextBlock Style="{StaticResource SectionHeaderStyle}" Text="À QUOI TU JOUES" />
+      </Border>
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Nom de slot" />
+      <TextBox x:Name="SlotBox" Style="{StaticResource FieldBoxStyle}" MaxLength="16" TextChanged="Changed" />
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="16 caractères maximum. Tu rejoins avec ce nom exact." />
+
+      <Border Style="{StaticResource SectionRuleStyle}">
+        <TextBlock Style="{StaticResource SectionHeaderStyle}" Text="CAMPAGNE" />
+      </Border>
+      <TextBlock x:Name="TotalText" FontWeight="SemiBold" Margin="0,0,0,8" />
+      <Border Style="{StaticResource CardStyle}">
+        <StackPanel>
+          <TextBlock FontWeight="SemiBold" Text="BioShock Remastered" />
+          <TextBlock Style="{StaticResource HintTextStyle}" TextWrapping="Wrap"
+                     Text="Niveaux : Lighthouse → Welcome to Rapture → Medical Pavilion → Neptune's Bounty → Smuggler's Hideout → Arcadia → Farmer's Market → Fort Frolic → Hephaestus → Ryan's Quarters → Olympus Heights → Apollo Square → Point Prometheus → Proving Grounds → Fontaine. Objectif : vaincre Fontaine." />
+        </StackPanel>
+      </Border>
+
+      <Border Style="{StaticResource SectionRuleStyle}">
+        <TextBlock Style="{StaticResource SectionHeaderStyle}" Text="OPTIONS" />
+      </Border>
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Périmètre des checks" />
+      <ListBox x:Name="ScopePicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="Clés" />
+        <ListBoxItem Content="Clés + ressources" />
+        <ListBoxItem Content="+ coffres / vendeurs" />
+        <ListBoxItem Content="+ conteneurs" />
+        <ListBoxItem Content="Tout" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Clés = armes / plasmides / outils. Ressources = ADAM, trousses, EVE. Tout = consommables et Gene Banks inclus." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Kit de départ" />
+      <ListBox x:Name="KitPicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="Aucun" />
+        <ListBoxItem Content="Basique" />
+        <ListBoxItem Content="Complet" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Basique = Wrench. Complet = + Incineration, Telekinesis, Research Camera (évite les softlocks d'histoire)." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Équilibrage de la progression" />
+      <ListBox x:Name="BalancePicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="Désactivé" />
+        <ListBoxItem Content="Normal" />
+        <ListBoxItem Content="Extrême" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Plus c'est haut, plus Archipelago avance la progression pour éviter un début bloqué." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Accessibilité" />
+      <ListBox x:Name="AccessPicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="Complète" />
+        <ListBoxItem Content="Minimale" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Complète : tout est accessible. Minimale : seule la victoire sur Fontaine est garantie." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Little Sisters" />
+      <ListBox x:Name="SistersPicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="Off" />
+        <ListBoxItem Content="On — checks" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Sauver ou récolter une Little Sister compte comme un check (21 au total)." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Conteneurs en check (%)" />
+      <ListBox x:Name="ContainerPicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="25" />
+        <ListBoxItem Content="50" />
+        <ListBoxItem Content="75" />
+        <ListBoxItem Content="100" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Part des conteneurs tirés au sort comme checks à chaque seed. N'agit qu'avec la portée conteneurs ou tout." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Checks par machine (max)" />
+      <ListBox x:Name="ShopChecksPicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="1" />
+        <ListBoxItem Content="2" />
+        <ListBoxItem Content="3" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="La seed tire 2 à ce maximum checks par machine (1 = un seul). N'agit qu'avec la portée coffres-forts ou plus." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Prix des checks de machines ($)" />
+      <ListBox x:Name="PricePicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="Gratuit" />
+        <ListBoxItem Content="5–30" />
+        <ListBoxItem Content="10–60" />
+        <ListBoxItem Content="30–150" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Chaque check de distributeur a un prix tiré par la seed dans cette fourchette." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Inflation par niveau (%)" />
+      <ListBox x:Name="InflationPicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="0" />
+        <ListBoxItem Content="15" />
+        <ListBoxItem Content="30" />
+        <ListBoxItem Content="50" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Les prix montent de ce pourcentage à chaque niveau de l'histoire." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Progression dans les machines" />
+      <ListBox x:Name="MachProgPicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="Off" />
+        <ListBoxItem Content="On" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Les checks de machines peuvent contenir des items de progression." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Corps d'ennemis" />
+      <Border x:Name="CorpsePlaytest" Visibility="Collapsed" HorizontalAlignment="Left" Margin="0,0,0,6" Padding="8,2" CornerRadius="4" Background="#F2B134">
+        <TextBlock FontSize="11" FontWeight="Bold" Foreground="#1A1200" Text="NOUVEAU — À TESTER (PLAYTEST)" />
+      </Border>
+      <ListBox x:Name="CorpsePicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="Off" />
+        <ListBoxItem Content="3" />
+        <ListBoxItem Content="5" />
+        <ListBoxItem Content="10" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Fouiller le corps d'un ennemi tué compte comme un check (nombre par niveau), avec l'icône et le nom Archipelago." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Remplacer le loot au sol" />
+      <ListBox x:Name="StripPicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="Off" />
+        <ListBoxItem Content="On" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="On : un objet vanilla ramassé au sol (munitions, soins, nourriture, armes) ne donne que 1 dollar. Conteneurs, coffres et distributeurs gardent leur contenu." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Clés de niveau" />
+      <ListBox x:Name="KeysPicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="Off" />
+        <ListBoxItem Content="On" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Expérimental. On : chaque niveau demande une clé mélangée dans le multimonde. Sans elle, tu es renvoyé au niveau précédent." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Mes clés chez les autres" />
+      <ListBox x:Name="ElsewherePicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="Off" />
+        <ListBoxItem Content="On" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Multimonde seulement, avec les clés de niveau sur On : tes clés sont placées chez les autres joueurs. Sans effet en solo." />
+
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Pièges (%)" />
+      <ListBox x:Name="TrapPicker" Style="{StaticResource SegmentedPickerStyle}" SelectionChanged="Changed">
+        <ListBoxItem Content="0" />
+        <ListBoxItem Content="10" />
+        <ListBoxItem Content="25" />
+        <ListBoxItem Content="50" />
+      </ListBox>
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Pourcentage de filler remplacé par Health Drain / EVE Drain." />
+    </StackPanel>
+
+    <StackPanel x:Name="Step2" Visibility="Collapsed" MaxWidth="860" HorizontalAlignment="Left">
+      <TextBlock Style="{StaticResource PageTitleStyle}" Text="Envoyer ton YAML à l'hôte" />
+      <TextBlock Style="{StaticResource BodyTextStyle}" Text="Ton fichier de réglages est prêt. Envoie-le à la personne qui héberge. Si c'est toi, il est déjà dans la liste de la page Héberger un multimonde." />
+      <Border Style="{StaticResource CardStyle}">
+        <StackPanel>
+          <TextBlock FontWeight="SemiBold" Text="Fichier enregistré" />
+          <TextBlock x:Name="YamlPathText" Margin="0,4,0,10" Foreground="{DynamicResource SubtleTextBrush}" TextWrapping="Wrap" />
+          <WrapPanel>
+            <Button Style="{StaticResource InlinePrimaryButtonStyle}" Content="Enregistrer sous..." Click="SaveAs_Click" />
+            <Button Style="{StaticResource InlineButtonStyle}" Content="Copier le texte" Click="Copy_Click" />
+            <Button Style="{StaticResource InlineButtonStyle}" Content="Afficher dans l'explorateur" Click="Reveal_Click" />
+          </WrapPanel>
+        </StackPanel>
+      </Border>
+      <TextBox x:Name="Preview" FontFamily="Consolas" FontSize="13" IsReadOnly="True" TextWrapping="NoWrap" HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto" MinHeight="240" MaxHeight="420" />
+    </StackPanel>
+
+    <StackPanel x:Name="Step3" Visibility="Collapsed" MaxWidth="720" HorizontalAlignment="Left">
+      <TextBlock Style="{StaticResource PageTitleStyle}" Text="Rejoindre la partie" />
+      <TextBlock Style="{StaticResource BodyTextStyle}" Text="L'hôte t'a renvoyé l'adresse de la room, par exemple archipelago.gg:38281. Le client s'y connecte. Les checks et grants passent par le mod in-jeu." />
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Adresse de la room" />
+      <TextBox x:Name="RoomServer" Style="{StaticResource FieldBoxStyle}" />
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="localhost, ou archipelago.gg suivi du port." />
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Nom de slot" />
+      <TextBox x:Name="RoomSlot" Style="{StaticResource FieldBoxStyle}" MaxLength="16" />
+      <TextBlock Style="{StaticResource FieldLabelStyle}" Text="Mot de passe" />
+      <PasswordBox x:Name="RoomPassword" Width="420" HorizontalAlignment="Left" Padding="6,5" />
+      <TextBlock Style="{StaticResource HintTextStyle}" Text="Laisse vide si la room n'en a pas." />
+    </StackPanel>
+
+    <StackPanel x:Name="Step4" Visibility="Collapsed" MaxWidth="760" HorizontalAlignment="Left">
+      <TextBlock Style="{StaticResource PageTitleStyle}" Text="Tout est prêt !" />
+      <Border Style="{StaticResource BannerStyle}" Background="{DynamicResource SuccessBackgroundBrush}" BorderBrush="{DynamicResource SuccessBorderBrush}">
+        <TextBlock x:Name="DoneText" Foreground="{DynamicResource SuccessTextBrush}" TextWrapping="Wrap" FontWeight="SemiBold" Text="La room est ouverte dans Partie. Lance BioShock Remastered : les checks partent quand tu ramasses ou fouilles en jeu." />
+      </Border>
+      <Border Style="{StaticResource CardStyle}">
+        <StackPanel>
+          <TextBlock Style="{StaticResource StepTitleStyle}" Text="En jeu" />
+          <TextBlock Style="{StaticResource BodyTextStyle}" Margin="0,8,0,0" Text="1. Lance BioShock Remastered. Le mod dinput8.dll est déjà à côté de BioshockHD.exe." />
+          <TextBlock Style="{StaticResource BodyTextStyle}" Text="2. Fouille les pickups / conteneurs / coffres. Le client envoie le check au serveur." />
+          <TextBlock Style="{StaticResource BodyTextStyle}" Text="3. Un objet reçu s'affiche dans Partie et est donné en jeu par le mod." />
+        </StackPanel>
+      </Border>
+    </StackPanel>
+  </Grid>
+</UserControl>

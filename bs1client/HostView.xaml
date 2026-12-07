@@ -1,0 +1,78 @@
+<UserControl x:Class="Bs1.AP.Client.HostView"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <StackPanel MaxWidth="860" HorizontalAlignment="Left">
+      <TextBlock Style="{StaticResource PageTitleStyle}" Text="Héberger un multimonde" />
+      <TextBlock Style="{StaticResource BodyTextStyle}" Text="La génération se fait avec ton installation d'Archipelago 0.6.2. La progression est sauvegardée : tu peux fermer le client et revenir." />
+      <TextBlock x:Name="StepCounter" FontWeight="SemiBold" Margin="0,0,0,12" />
+      <Border Style="{StaticResource CardStyle}">
+        <Grid>
+          <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+          </Grid.ColumnDefinitions>
+          <Border Style="{StaticResource StepChipStyle}">
+            <TextBlock x:Name="StepNumber" HorizontalAlignment="Center" VerticalAlignment="Center" FontWeight="SemiBold" />
+          </Border>
+          <StackPanel Grid.Column="1">
+          <Grid>
+            <TextBlock x:Name="StepTitle" Style="{StaticResource StepTitleStyle}" />
+            <TextBlock x:Name="StepDone" HorizontalAlignment="Right" VerticalAlignment="Center" FontWeight="SemiBold" Foreground="{DynamicResource SuccessTextBrush}" Text="Terminé" Visibility="Collapsed" />
+          </Grid>
+
+          <StackPanel x:Name="PanelAp" Margin="0,12,0,0">
+            <TextBlock Style="{StaticResource BodyText}" Text="BioShock a besoin d'Archipelago 0.6.2. Indique le dossier qui contient ArchipelagoGenerate.exe, ou Generate.py si c'est une installation source." />
+            <Grid>
+              <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+              </Grid.ColumnDefinitions>
+              <TextBox x:Name="ApPathBox" TextChanged="ApPath_Changed" />
+              <Button Grid.Column="1" Margin="10,0,0,0" Content="Parcourir..." Click="Browse_Click" />
+            </Grid>
+            <TextBlock x:Name="ApStatus" Margin="0,8,0,8" TextWrapping="Wrap" />
+            <Button HorizontalAlignment="Left" Content="Page de téléchargement 0.6.2" Click="GetAp_Click" />
+          </StackPanel>
+
+          <StackPanel x:Name="PanelWorld" Margin="0,12,0,0">
+            <TextBlock Style="{StaticResource BodyText}" Text="L'apworld apprend BioShock à Archipelago. Le client installe la copie qu'il embarque dans custom_worlds." />
+            <TextBlock x:Name="WorldStatus" Margin="0,0,0,8" TextWrapping="Wrap" />
+            <StackPanel Orientation="Horizontal">
+              <Button Style="{StaticResource PrimaryButton}" Content="Installer l'apworld" Click="Install_Click" />
+              <Button Margin="8,0,0,0" Content="Ouvrir custom_worlds" Click="OpenWorlds_Click" />
+            </StackPanel>
+          </StackPanel>
+
+          <StackPanel x:Name="PanelYaml" Margin="0,12,0,0">
+            <TextBlock Style="{StaticResource BodyText}" Text="Ajoute le YAML de chaque joueur. Le tien est ajouté quand tu l'enregistres dans Rejoindre." />
+            <ListBox x:Name="YamlList" MinHeight="120" MaxHeight="220" />
+            <TextBlock x:Name="YamlStatus" Margin="0,8,0,8" Foreground="{DynamicResource SubtleTextBrush}" />
+            <StackPanel Orientation="Horizontal">
+              <Button Style="{StaticResource PrimaryButton}" Content="Ajouter des YAML..." Click="Add_Click" />
+              <Button Margin="8,0,0,0" Content="Retirer" Click="Remove_Click" />
+            </StackPanel>
+          </StackPanel>
+
+          <StackPanel x:Name="PanelGenerate" Margin="0,12,0,0">
+            <TextBlock Style="{StaticResource BodyText}" Text="Archipelago mélange les objets et écrit un fichier AP_xxxx.zip. Le détail passe dans le journal de la page Partie." />
+            <Button x:Name="GenerateButton" Style="{StaticResource PrimaryButton}" HorizontalAlignment="Left" Content="Générer le multimonde" Click="Generate_Click" />
+            <TextBlock x:Name="GenerateStatus" Margin="0,8,0,0" TextWrapping="Wrap" />
+          </StackPanel>
+
+          <StackPanel x:Name="PanelHost" Margin="0,12,0,0">
+            <TextBlock Style="{StaticResource BodyText}" Text="Envoie le zip sur archipelago.gg, ou lance le serveur sur ce PC. Le port habituel est 38281." />
+            <StackPanel Orientation="Horizontal">
+              <Button Style="{StaticResource PrimaryButton}" Content="Ouvrir la page d'upload" Click="Upload_Click" />
+              <Button Margin="8,0,0,0" Content="Afficher le zip" Click="Reveal_Click" />
+              <Button Margin="8,0,0,0" Content="Serveur local" Click="Server_Click" />
+            </StackPanel>
+          </StackPanel>
+
+          <StackPanel x:Name="PanelDone" Margin="0,12,0,0">
+            <TextBlock Style="{StaticResource BodyText}" Text="La room peut accueillir les joueurs. Pour jouer, ouvre Partie et rejoins avec le même nom de slot." />
+          </StackPanel>
+          </StackPanel>
+        </Grid>
+      </Border>
+    </StackPanel>
+</UserControl>

@@ -1,0 +1,15 @@
+﻿bin/
+obj/
+.vs/
+__pycache__/
+*.pyc
+*.dll
+*.lib
+*.pdb
+*.bak*
+sauvegarde_*
+release/
+dist/
+staging/
+rapports/
+research/
