@@ -61,7 +61,7 @@ Levels are played in the normal story order.
 
 ## Have any comments, concerns, or issues regarding this Archipelago?
 Since this mod is in active development, you may encounter softlocks, crashes, or minor bugs.
-* **Need help or found a bug?** Join our **[Discord Server](https://discord.gg/sTwHsm8y7U)** and **open a support ticket** to send us your bug report so our team can investigate and fix the issue.
+* **Need help or found a bug?** Join our **[Discord Server]([https://discord.gg/sTwHsm8y7U](https://discord.gg/Vdrd9JvcB2))** and **open a support ticket** to send us your bug report so our team can investigate and fix the issue.
 * **When submitting your bug report in a ticket**, please include:
   * Your **Archipelago seed**
   * Your **YAML configuration file**
