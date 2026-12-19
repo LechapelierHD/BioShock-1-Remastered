@@ -1,0 +1,17 @@
+Antivirus Note
+
+On VirusTotal, 1 engine out of 69 (Cynet) flags our mod file dinput8.dll as "Malicious (score: 100)".
+The other 68 engines do not flag it, including Microsoft Defender, Kaspersky, ESET, Malwarebytes,
+Symantec, Avast, AVG, Avira and BitDefender.
+
+We believe this is a false positive: the mod is a DLL loaded by the game that reads and modifies the
+game's memory, which some automatic scanners consider suspicious. We sent a false positive report
+to Cynet and they received it. The detection may remain until they review it.
+
+Check the result yourself:
+https://www.virustotal.com/gui/file/e9f96714cce1bcaf8abc6fa2433f71ef9c2b1c7a162cfe40faaa02ff354915e5/detection
+
+This result only concerns dinput8.dll, version 1.0.4, SHA-256:
+e9f96714cce1bcaf8abc6fa2433f71ef9c2b1c7a162cfe40faaa02ff354915e5
+
+Download the mod only from the official page.
