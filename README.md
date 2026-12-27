@@ -1,79 +1,95 @@
-# BioShock 1 Remastered — Archipelago Randomizer
+# BioShock Remastered — Archipelago Randomizer
 
->  **PLAYTEST — Under development - Everything is subject to change and improvement relative to where they are needed.**
-> Several features have not been fully validated in-game yet. Back up your saves, and expect bugs.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**Website / Options site:** https://lechapelierhd.github.io/BioShock1-AP-site/
-**Synthorium catalog:** https://lechapelierhd.github.io/Synthorium-site/worlds.html
-**Releases:** https://github.com/LechapelierHD/BioShock-1-Remastered/releases
+> **Playtest release — under active development.**
+> Several features have not been fully validated in-game yet. Back up your saves before playing and expect bugs.
 
+Rediscover Rapture in a new way. This mod turns **BioShock Remastered** into a multiworld randomizer for [Archipelago](https://archipelago.gg).
 
-Rediscover Rapture in a new way! This mod turns **BioShock Remastered** into a multiworld randomizer compatible with [Archipelago](https://archipelago.gg).
+Searching a container or opening a safe can send an item to you, or to a friend playing a completely different game. When another player finds one of your items, the client delivers it to you while you play. You can play **solo** or in a **multiworld**.
 
-Searching a container or opening a safe can send an item to you, or to a friend playing a completely different game. When another player finds one of your items, the client delivers it to you while you play.
+**Goal:** defeat Fontaine (or, optionally, rescue or harvest every Little Sister).
 
-Play **solo** or **in a multiworld**.
+| Resource | Link |
+|---|---|
+| Options site | https://lechapelierhd.github.io/BioShock1-AP-site/ |
+| Synthorium catalog | https://lechapelierhd.github.io/Synthorium-site/worlds.html |
+| Releases | https://github.com/LechapelierHD/BioShock-1-Remastered/releases |
+| Support | [Discord](https://discord.gg/Vdrd9JvcB2) |
 
 ---
 
-## Goal:
-Defeat the final boss Fontaine.
+## What is randomized
 
----
+### Items sent through the multiworld
+- **Weapons:** Pistol, Machine Gun, Shotgun, Chemical Thrower, Crossbow, Grenade Launcher, Research Camera and weapon mods.
+- **Plasmids:** Incinerate!, Telekinesis, Winter Blast, Insect Swarm, Enrage!, Target Dummy, Cyclone Trap and more.
+- **Tonics:** physical, combat, engineering and research tonics.
+- **Upgrades:** plasmid and tonic slots, plasmid and tonic upgrades, max health and max EVE.
+- **Supplies:** ADAM, first aid kits, EVE hypos, dollars, ammunition and consumables.
+- **Traps (optional):** Health Drain, EVE Drain, Teleport, Weapon Jam and Inverted Keys.
+- **Level access keys (optional):** one key per level, shuffled into the multiworld.
 
-## What Is Randomized?
+The story is not rewritten. The game still hands you what it needs you to have; Electro Bolt, for example, stays in the intro scene.
 
-### Items in the multiworld
-* **Weapons:** Pistol, Machine Gun, Shotgun, Chemical Thrower, Crossbow, Grenade Launcher, Research Camera, and weapon mods.
-* **Plasmids:** Incinerate!, Telekinesis, Winter Blast, Insect Swarm, Enrage, Target Dummy, Cyclone Trap and more.
-* **Tonics:** Physical, combat, engineering and research tonics.
-* **Upgrades:** Plasmid and tonic slots, plasmid/tonic upgrades, max health and max EVE.
-* **Supplies:** ADAM, first aid kits, EVE hypos, dollars, ammunition and consumables.
-* **Traps (optional):** Health Drain and EVE Drain.
+### Locations (checks)
+Depending on the **Location Scope** you choose:
 
-The story is not rewritten: the game still hands you the items it needs you to have (Electro Bolt, for example, stays in the intro scene).
+| Scope | Adds |
+|---|---|
+| Key items | Weapons, plasmids and tools |
+| Resources | ADAM, first aid kits and EVE hypos |
+| Safes and vending machines | Safes, vending machines and similar stations |
+| Containers | Trash cans, crates, suitcases, many corpses and more |
+| Everything | Consumables on the ground and extra stations such as Gene Banks |
 
-### The following locations/containers are considered checks.
-Depending on the location scope you choose:
-* **Key items:** Weapons, plasmids and tools.
-* **Resources:** ADAM, first aid kits and EVE hypos.
-* **Safes and vending machines.**
-* **Containers:** Trash cans, crates, suitcases, many corpses and more.
-* **Everything:** Adds consumables on the ground and some stations, such as Gene Banks.
-* **Little Sisters (optional):** Saving or harvesting one counts as a check.
-* **Enemy corpses (optional, experimental):** Up to 10 checks per level for searching enemies you killed.
+Optional extras:
+- **Little Sisters:** rescuing or harvesting one counts as a check.
+- **Enemy corpses (experimental):** up to 10 checks per level for searching enemies you killed.
 
 Not every object in the game is a check.
 
 ---
 
-##  Configurable options to make your run easier or harder relative to how you choose to start.
-* **Location scope:** From key items only to a much longer exploration run.
-* **Starting kit:**
-  * *None:* No starting items.
-  * *Basic:* Start with the Wrench.
-  * *Full:* Wrench, Incinerate!, Telekinesis and Research Camera.
-* **Replace ground loot:** Weapons, ammo, health items and food lying on the ground, at active locations, give 1 dollar instead.
-* **Trap percentage:** Replace 0 to 50% of the filler items with traps.
-* **Little Sister and enemy corpse checks:** Turn them on or off.
+## Options
 
-Levels are played in the normal story order.
+- **Location Scope:** from key items only to a long exploration run.
+- **Container Check Percentage:** how many containers are active.
+- **Max Checks per Machine, Shop Price Minimum / Maximum, Shop Inflation per Level:** how vending machines and stations behave as checks.
+- **Progression Items in Machines:** allow or forbid progression items in machines.
+- **Starting Kit:**
+  - *None:* no starting items.
+  - *Basic:* the Wrench.
+  - *Full:* Wrench, Incinerate!, Telekinesis and Research Camera.
+- **Level Access Keys (experimental):** each level needs its key. Until you have it, the client sends you back to the previous level. The Medical Pavilion key is given at the start.
+- **Replace Ground Loot:** weapons, ammo, health items and food lying on the ground at active locations give 1 dollar instead.
+- **Trap Percentage:** replace 0 to 50 % of the filler items with traps.
+- **Goal, Little Sister Checks, Enemy Corpse Checks per Level.**
 
-## Have any comments, concerns, or issues regarding this Archipelago?
-Since this mod is in active development, you may encounter softlocks, crashes, or minor bugs.
-* **Need help or found a bug?** Join our **[Discord Server]([https://discord.gg/sTwHsm8y7U](https://discord.gg/Vdrd9JvcB2)** and **open a support ticket** to send us your bug report so our team can investigate and fix the issue.
-* **When submitting your bug report in a ticket**, please include:
-  * Your **Archipelago seed**
-  * Your **YAML configuration file**
-  * Any **error logs** generated by the launcher (`BioShock.AP.Launcher`)
+Presets: **Short**, **Standard** and **Everything**.
+
+Without Level Access Keys, levels are played in the normal story order.
+
 ---
 
-## ⚠️ DISCLAIMER 
-* Some levels cannot be revisited. Collect what you can before moving on.
-* The generator keeps progression items out of levels with no return and off enemy corpses.
+## Warnings
 
-* ## License & Credits
+- Some levels cannot be revisited. Collect what you can before moving on.
+- The generator keeps progression items out of levels with no return and off enemy corpses.
+- This is a playtest: you may meet soft-locks, crashes or minor bugs.
 
-This project is licensed under the **MIT License** - see the [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) file for details.
+## Support and bug reports
 
-*Note: Parts of this project were generated with AI assistance, then manually reviewed, analyzed, tested, and corrected by a human.*
+Join the [Discord server](https://discord.gg/Vdrd9JvcB2) and open a support ticket. Please include:
+- your **Archipelago seed**;
+- your **YAML configuration file**;
+- any **error logs** produced by the launcher (`BioShock.AP.Launcher`).
+
+---
+
+## License and credits
+
+Released under the [MIT License](LICENSE).
+
+*Parts of this project were generated with AI assistance, then reviewed, analyzed, tested and corrected by a human. See [AI_DISCLOSURE.md](AI_DISCLOSURE.md).*
